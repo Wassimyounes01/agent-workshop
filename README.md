@@ -18,6 +18,18 @@ A box office sold 45 tickets and refunded 7. One worker counts sales, another co
 
 The included workers use local examples. For real tasks you supply the work and review functions or connect a compatible model.
 
+## Which support replies need a new prompt?
+
+A spreadsheet that marks every unsuccessful answer as a refusal can send you chasing the wrong problem. A timeout and a confidently incorrect answer need different fixes.
+
+**Worked example** — Label ten test requests in an audit file. Six passed, two were wrong, one was refused and one timed out. Count the timeout as an error. The audit should show **60% passed** across ten requests and **11.11% refused** across nine classified responses. The error keeps the report incomplete.
+
+**What you gain** — Review the two wrong answers for prompt changes and investigate the timeout separately. Check the counts before comparing another model on those same ten requests.
+
+**When to keep it simple** — For a single reply, read it directly. The audit summarizes the labels you provide and cannot judge their accuracy.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Quick start
 
 From the checkout, use **Python 3.11+**. These examples need no server, account or package install.
