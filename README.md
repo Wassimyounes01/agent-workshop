@@ -6,6 +6,18 @@
 
 [Quick start](#quick-start) · [Build a brief](docs/brief.md) · [Run local workers](docs/local.md) · [Hermes setup](docs/hermes.md) · [Measure refusals](docs/outcomes.md)
 
+## Would anyone notice if two workers counted the same refund?
+
+A box office sold 45 tickets and refunded 7. One worker counts sales, another counts refunds, and the final task calculates how many tickets are still held. The correct count is **38**. A deliberately broken version subtracts refunds twice and produces 31. The reviewer catches the error.
+
+- **Plan a bigger job** — Turn [a ticket workflow](examples/tickets.json) into a brief that shows which tasks can start together and what the final reviewer should check.
+- **Evaluate model replies** — Separate incorrect answers, refusals, errors and ungraded replies. That tells you whether to change the task, repair a failed run or finish grading.
+
+> [!TIP]
+> Run `python -m agent_workshop demo`, then add `--broken` and compare the review decisions. The second command should fail.
+
+The included workers use local examples. For real tasks you supply the work and review functions or connect a compatible model.
+
 ## Quick start
 
 From the checkout, use **Python 3.11+**. These examples need no server, account or package install.
