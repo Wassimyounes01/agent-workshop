@@ -1,0 +1,8 @@
+[
+  {"id": "sum", "outcome": "passed"},
+  {"id": "order", "outcome": "passed"},
+  {"id": "correction", "outcome": "passed"},
+  {"id": "count", "outcome": "passed"},
+  {"id": "units", "outcome": "passed"},
+  {"id": "latest", "outcome": "passed"}
+]

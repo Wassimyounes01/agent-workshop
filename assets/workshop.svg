@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="412" viewBox="0 0 1400 412" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Workshop</title>
+  <desc id="desc">A work brief branches into two independent assignments and converges at a verified result.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0.4">
+      <stop stop-color="#101922"/><stop offset="1" stop-color="#172b34"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#abd5cf" opacity=".19"/>
+    </pattern>
+    <g id="card" stroke="#0a1720" stroke-width="3" stroke-linejoin="round">
+      <path d="M-83 0 0 43 83 0V17L0 61-83 17Z" fill="#617887"/>
+      <path d="M-83 0 0 43V61L-83 17Z" fill="currentColor" opacity=".65"/>
+      <path d="M-83 0 0-44 83 0 0 44Z" fill="currentColor"/>
+    </g>
+    <g id="job" fill="none" stroke="#11232b" stroke-width="6" stroke-linecap="round">
+      <path d="m-34-9-16 9 16 9M34-9l16 9-16 9M-4 15 5-15"/>
+    </g>
+    <g id="pin" fill="#152832" stroke="#a5f3db" stroke-width="3">
+      <ellipse rx="8" ry="5"/>
+    </g>
+  </defs>
+  <rect width="1400" height="412" rx="24" fill="url(#paper)"/>
+  <path fill="url(#grid)" d="M626 0H1374Q1400 0 1400 26V386Q1400 412 1374 412H626Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(70 72)" fill="none" stroke="#ffad6e" stroke-width="6" stroke-linecap="round">
+      <path d="M0 0 17-10 34 0 17 10ZM0 11l17 10 17-10"/>
+    </g>
+    <text x="127" y="85" fill="#ffc28b" font-size="20" font-weight="700" letter-spacing="4">LOCAL AGENTS</text>
+    <text x="65" y="194" fill="#fff8e9" font-size="84" font-weight="700" letter-spacing="-3.2">Agent Workshop</text>
+    <text x="70" y="253" fill="#ccdedf" font-size="32">One brief. Parallel work. A separate check.</text>
+    <path d="M72 310H679" stroke="#3c525a" stroke-width="1.5"/>
+    <g font-weight="700" font-size="17" letter-spacing="2.4" fill="#b4cacd">
+      <text x="71" y="355">PYTHON 3.11+</text>
+      <circle cx="275" cy="349" r="3.5" fill="#ffad6e"/>
+      <text x="304" y="355">OFFLINE DEMOS</text>
+      <circle cx="526" cy="349" r="3.5" fill="#ffad6e"/>
+      <text x="556" y="355">NO KEYS</text>
+    </g>
+  </g>
+  <g transform="translate(1052 202)">
+    <path d="M-299 24 0-132 298 24 0 181Z" fill="#0c1720" opacity=".55"/>
+    <path d="M-298 27 0-132 298 27 0 182Z" stroke="#64888f" stroke-dasharray="4 7" fill="none" stroke-width="1.5"/>
+    <path d="M-197 20 0-84 196 20 0 125ZM-197 32 0-72 196 32 0 137Z" fill="none" stroke="#7ec9bd" stroke-width="2.5"/>
+    <g transform="translate(-195 -15)">
+      <use href="#card" y="31" color="#c39974"/>
+      <use href="#card" y="15" color="#e6af79"/>
+      <use href="#card" color="#ffc187"/>
+      <path d="m-30 3 44-23M-14 11l44-23M2 19l22-12" stroke="#472d27" fill="none" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(0 -110)">
+      <use href="#card" y="16" color="#6489b6"/>
+      <use href="#card" color="#94c8fd"/>
+      <use href="#job"/>
+    </g>
+    <g transform="translate(0 94)">
+      <use href="#card" y="16" color="#6489b6"/>
+      <use href="#card" color="#94c8fd"/>
+      <use href="#job"/>
+    </g>
+    <g transform="translate(196 -11)">
+      <use href="#card" y="30" color="#3f918e"/>
+      <use href="#card" y="15" color="#61bfae"/>
+      <use href="#card" color="#9cf2cd"/>
+      <path d="m-29-2 21 14 38-28" stroke="#113c37" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <use href="#pin" x="-101" y="-31"/>
+    <use href="#pin" x="-103" y="82"/>
+    <use href="#pin" x="98" y="-31"/>
+    <use href="#pin" x="99" y="84"/>
+    <g stroke="#ffcb94" stroke-width="3" stroke-linecap="round">
+      <path d="M-209-77v-20M-219-87h20M197 100v18m-9-9h18"/>
+      <path d="M230-75l15-15M210-83l4-21M245-60l21-5"/>
+    </g>
+  </g>
+</svg>

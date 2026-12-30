@@ -1,0 +1,12 @@
+{
+  "goal": "Calculate the net number of tickets held after two sales and a partial refund.",
+  "constraints": [
+    "The sales are 18 and 27 tickets. Seven tickets were refunded.",
+    "Use whole tickets. Do not include any buyer information."
+  ],
+  "checks": [
+    "Gross sales include both batches.",
+    "The refund is counted once.",
+    "The final answer is a single integer equal to gross sales minus refunds."
+  ]
+}
